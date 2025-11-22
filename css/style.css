@@ -1,0 +1,98 @@
+/* Fondo de la página */
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+/* Contenido al centro */
+.pagina {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Tarjeta principal */
+.tarjeta {
+    width: 500px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Franja Rosada */
+.tarjeta-header {
+    height: 180px;
+    background-color: #eb94da;
+    position: relative;
+}
+
+/* Contenedor de la foto que se superpone */
+.avatar {
+    position: absolute;
+    left: 40px;
+    bottom: -60px;      /* baja la mitad de la altura del avatar */
+    width: 170px;
+    height: 170px;
+}
+
+/* Imagen de la foto */
+.foto {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    object-fit: cover;
+}
+
+/* Cuerpo de la tarjeta */
+.cuerpo-tarjeta {
+    padding: 80px 40px 35px; /* espacio arriba para la foto */
+}
+
+/* Tipografía y textos */
+.nombre {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+}
+
+.ubicacion {
+    margin: 0 0 14px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.descripcion {
+    margin: 0 0 18px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.biografia {
+    margin: 0 0 24px 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Botón Editar Perfil */
+.botoneditarperfil {
+    padding: 10px 24px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.botoneditarperfil:hover {
+    background: #f0f0f0;
+}
